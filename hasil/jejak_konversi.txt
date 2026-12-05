@@ -1,0 +1,6 @@
+START: Simbol awal: K
+DEL: Nonterminal nullable: tidak ada
+TERM: 10 simbol bantu terminal
+BIN: 1 simbol bantu produksi biner
+UNIT: 6 produksi unit dihilangkan
+CLEAN: 58 produksi CNF dapat digunakan dari K

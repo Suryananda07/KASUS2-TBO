@@ -1,0 +1,7 @@
+﻿i,j,token,nonterminal,backpointer
+1,1,puniki,"S, T_Det_Dem",C03 S → Det_Dem | C52 T_Det_Dem → Det_Dem
+1,2,puniki buku,K,"C01 K → S P, k=1, S[1,1] + P[2,2]"
+1,3,puniki buku satua,K,"C01 K → S P, k=1, S[1,1] + P[2,3]"
+2,2,buku,"NP, Nom, P, S, T_Noun",C33 NP → Noun | C40 Nom → Noun | C17 P → Noun | C07 S → Noun | C53 T_Noun → Noun
+2,3,buku satua,"K, NP, Nom, P, S","C01 K → S P, k=2, S[2,2] + P[3,3] | C37 NP → T_Noun Nom, k=2, T_Noun[2,2] + Nom[3,3] | C43 Nom → T_Noun Nom, k=2, T_Noun[2,2] + Nom[3,3] | C21 P → T_Noun Nom, k=2, T_Noun[2,2] + Nom[3,3] | C12 S → T_Noun Nom, k=2, T_Noun[2,2] + Nom[3,3]"
+3,3,satua,"NP, Nom, P, S, T_Noun",C33 NP → Noun | C40 Nom → Noun | C17 P → Noun | C07 S → Noun | C53 T_Noun → Noun

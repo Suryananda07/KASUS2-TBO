@@ -1,0 +1,444 @@
+[
+  {
+    "id": "C01",
+    "lhs": "K",
+    "rhs": [
+      "S",
+      "P"
+    ]
+  },
+  {
+    "id": "C02",
+    "lhs": "K",
+    "rhs": [
+      "S",
+      "X1"
+    ]
+  },
+  {
+    "id": "C03",
+    "lhs": "S",
+    "rhs": [
+      "Det_Dem"
+    ]
+  },
+  {
+    "id": "C04",
+    "lhs": "S",
+    "rhs": [
+      "Nom",
+      "T_Adj"
+    ]
+  },
+  {
+    "id": "C05",
+    "lhs": "S",
+    "rhs": [
+      "Nom",
+      "T_Det_Dem"
+    ]
+  },
+  {
+    "id": "C06",
+    "lhs": "S",
+    "rhs": [
+      "Nom",
+      "T_Pronoun"
+    ]
+  },
+  {
+    "id": "C07",
+    "lhs": "S",
+    "rhs": [
+      "Noun"
+    ]
+  },
+  {
+    "id": "C08",
+    "lhs": "S",
+    "rhs": [
+      "Pronoun"
+    ]
+  },
+  {
+    "id": "C09",
+    "lhs": "S",
+    "rhs": [
+      "PropNoun"
+    ]
+  },
+  {
+    "id": "C10",
+    "lhs": "S",
+    "rhs": [
+      "T_Det_Art",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C11",
+    "lhs": "S",
+    "rhs": [
+      "T_Noun",
+      "ArtName"
+    ]
+  },
+  {
+    "id": "C12",
+    "lhs": "S",
+    "rhs": [
+      "T_Noun",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C13",
+    "lhs": "S",
+    "rhs": [
+      "T_PropNoun",
+      "Name"
+    ]
+  },
+  {
+    "id": "C14",
+    "lhs": "P",
+    "rhs": [
+      "Nom",
+      "T_Adj"
+    ]
+  },
+  {
+    "id": "C15",
+    "lhs": "P",
+    "rhs": [
+      "Nom",
+      "T_Det_Dem"
+    ]
+  },
+  {
+    "id": "C16",
+    "lhs": "P",
+    "rhs": [
+      "Nom",
+      "T_Pronoun"
+    ]
+  },
+  {
+    "id": "C17",
+    "lhs": "P",
+    "rhs": [
+      "Noun"
+    ]
+  },
+  {
+    "id": "C18",
+    "lhs": "P",
+    "rhs": [
+      "PropNoun"
+    ]
+  },
+  {
+    "id": "C19",
+    "lhs": "P",
+    "rhs": [
+      "T_Det_Art",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C20",
+    "lhs": "P",
+    "rhs": [
+      "T_Noun",
+      "ArtName"
+    ]
+  },
+  {
+    "id": "C21",
+    "lhs": "P",
+    "rhs": [
+      "T_Noun",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C22",
+    "lhs": "P",
+    "rhs": [
+      "T_PropNoun",
+      "Name"
+    ]
+  },
+  {
+    "id": "C23",
+    "lhs": "Ket",
+    "rhs": [
+      "Adv_Wkt"
+    ]
+  },
+  {
+    "id": "C24",
+    "lhs": "Ket",
+    "rhs": [
+      "T_Noun_Wkt",
+      "T_Det_Dem"
+    ]
+  },
+  {
+    "id": "C25",
+    "lhs": "Ket",
+    "rhs": [
+      "T_Prep_Asal",
+      "NP"
+    ]
+  },
+  {
+    "id": "C26",
+    "lhs": "Ket",
+    "rhs": [
+      "T_Prep_Asal",
+      "T_Adv_Wkt"
+    ]
+  },
+  {
+    "id": "C27",
+    "lhs": "Ket",
+    "rhs": [
+      "T_Prep_Lok",
+      "NP"
+    ]
+  },
+  {
+    "id": "C28",
+    "lhs": "Ket",
+    "rhs": [
+      "T_Prep_Lok",
+      "TimeNP"
+    ]
+  },
+  {
+    "id": "C29",
+    "lhs": "TimeNP",
+    "rhs": [
+      "T_Noun_Wkt",
+      "T_Det_Dem"
+    ]
+  },
+  {
+    "id": "C30",
+    "lhs": "NP",
+    "rhs": [
+      "Nom",
+      "T_Adj"
+    ]
+  },
+  {
+    "id": "C31",
+    "lhs": "NP",
+    "rhs": [
+      "Nom",
+      "T_Det_Dem"
+    ]
+  },
+  {
+    "id": "C32",
+    "lhs": "NP",
+    "rhs": [
+      "Nom",
+      "T_Pronoun"
+    ]
+  },
+  {
+    "id": "C33",
+    "lhs": "NP",
+    "rhs": [
+      "Noun"
+    ]
+  },
+  {
+    "id": "C34",
+    "lhs": "NP",
+    "rhs": [
+      "PropNoun"
+    ]
+  },
+  {
+    "id": "C35",
+    "lhs": "NP",
+    "rhs": [
+      "T_Det_Art",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C36",
+    "lhs": "NP",
+    "rhs": [
+      "T_Noun",
+      "ArtName"
+    ]
+  },
+  {
+    "id": "C37",
+    "lhs": "NP",
+    "rhs": [
+      "T_Noun",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C38",
+    "lhs": "NP",
+    "rhs": [
+      "T_PropNoun",
+      "Name"
+    ]
+  },
+  {
+    "id": "C39",
+    "lhs": "Nom",
+    "rhs": [
+      "Nom",
+      "T_Adj"
+    ]
+  },
+  {
+    "id": "C40",
+    "lhs": "Nom",
+    "rhs": [
+      "Noun"
+    ]
+  },
+  {
+    "id": "C41",
+    "lhs": "Nom",
+    "rhs": [
+      "PropNoun"
+    ]
+  },
+  {
+    "id": "C42",
+    "lhs": "Nom",
+    "rhs": [
+      "T_Noun",
+      "ArtName"
+    ]
+  },
+  {
+    "id": "C43",
+    "lhs": "Nom",
+    "rhs": [
+      "T_Noun",
+      "Nom"
+    ]
+  },
+  {
+    "id": "C44",
+    "lhs": "Nom",
+    "rhs": [
+      "T_PropNoun",
+      "Name"
+    ]
+  },
+  {
+    "id": "C45",
+    "lhs": "ArtName",
+    "rhs": [
+      "T_Det_Art",
+      "Name"
+    ]
+  },
+  {
+    "id": "C46",
+    "lhs": "Name",
+    "rhs": [
+      "PropNoun"
+    ]
+  },
+  {
+    "id": "C47",
+    "lhs": "Name",
+    "rhs": [
+      "T_PropNoun",
+      "Name"
+    ]
+  },
+  {
+    "id": "C48",
+    "lhs": "X1",
+    "rhs": [
+      "P",
+      "Ket"
+    ]
+  },
+  {
+    "id": "C49",
+    "lhs": "T_Adj",
+    "rhs": [
+      "Adj"
+    ]
+  },
+  {
+    "id": "C50",
+    "lhs": "T_Adv_Wkt",
+    "rhs": [
+      "Adv_Wkt"
+    ]
+  },
+  {
+    "id": "C51",
+    "lhs": "T_Det_Art",
+    "rhs": [
+      "Det_Art"
+    ]
+  },
+  {
+    "id": "C52",
+    "lhs": "T_Det_Dem",
+    "rhs": [
+      "Det_Dem"
+    ]
+  },
+  {
+    "id": "C53",
+    "lhs": "T_Noun",
+    "rhs": [
+      "Noun"
+    ]
+  },
+  {
+    "id": "C54",
+    "lhs": "T_Noun_Wkt",
+    "rhs": [
+      "Noun_Wkt"
+    ]
+  },
+  {
+    "id": "C55",
+    "lhs": "T_Prep_Asal",
+    "rhs": [
+      "Prep_Asal"
+    ]
+  },
+  {
+    "id": "C56",
+    "lhs": "T_Prep_Lok",
+    "rhs": [
+      "Prep_Lok"
+    ]
+  },
+  {
+    "id": "C57",
+    "lhs": "T_Pronoun",
+    "rhs": [
+      "Pronoun"
+    ]
+  },
+  {
+    "id": "C58",
+    "lhs": "T_PropNoun",
+    "rhs": [
+      "PropNoun"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+﻿id,ruas_kiri,ruas_kanan,aturan_asal,jalur_unit
+C01,K,S P,R01,K
+C02,K,S X1,R02,K
+C03,S,Det_Dem,R05,S
+C04,S,Nom T_Adj,R22,S → NP → Nom
+C05,S,Nom T_Det_Dem,R17,S → NP
+C06,S,Nom T_Pronoun,R18,S → NP
+C07,S,Noun,R19,S → NP → Nom
+C08,S,Pronoun,R04,S
+C09,S,PropNoun,R25,S → NP → Nom → Name
+C10,S,T_Det_Art Nom,R16,S → NP
+C11,S,T_Noun ArtName,R23,S → NP → Nom
+C12,S,T_Noun Nom,R21,S → NP → Nom
+C13,S,T_PropNoun Name,R26,S → NP → Nom → Name
+C14,P,Nom T_Adj,R22,P → NP → Nom
+C15,P,Nom T_Det_Dem,R17,P → NP
+C16,P,Nom T_Pronoun,R18,P → NP
+C17,P,Noun,R19,P → NP → Nom
+C18,P,PropNoun,R25,P → NP → Nom → Name
+C19,P,T_Det_Art Nom,R16,P → NP
+C20,P,T_Noun ArtName,R23,P → NP → Nom
+C21,P,T_Noun Nom,R21,P → NP → Nom
+C22,P,T_PropNoun Name,R26,P → NP → Nom → Name
+C23,Ket,Adv_Wkt,R08,Ket
+C24,Ket,T_Noun_Wkt T_Det_Dem,R14,Ket → TimeNP
+C25,Ket,T_Prep_Asal NP,R11,Ket → PP
+C26,Ket,T_Prep_Asal T_Adv_Wkt,R13,Ket → PP
+C27,Ket,T_Prep_Lok NP,R10,Ket → PP
+C28,Ket,T_Prep_Lok TimeNP,R12,Ket → PP
+C29,TimeNP,T_Noun_Wkt T_Det_Dem,R14,TimeNP
+C30,NP,Nom T_Adj,R22,NP → Nom
+C31,NP,Nom T_Det_Dem,R17,NP
+C32,NP,Nom T_Pronoun,R18,NP
+C33,NP,Noun,R19,NP → Nom
+C34,NP,PropNoun,R25,NP → Nom → Name
+C35,NP,T_Det_Art Nom,R16,NP
+C36,NP,T_Noun ArtName,R23,NP → Nom
+C37,NP,T_Noun Nom,R21,NP → Nom
+C38,NP,T_PropNoun Name,R26,NP → Nom → Name
+C39,Nom,Nom T_Adj,R22,Nom
+C40,Nom,Noun,R19,Nom
+C41,Nom,PropNoun,R25,Nom → Name
+C42,Nom,T_Noun ArtName,R23,Nom
+C43,Nom,T_Noun Nom,R21,Nom
+C44,Nom,T_PropNoun Name,R26,Nom → Name
+C45,ArtName,T_Det_Art Name,R24,ArtName
+C46,Name,PropNoun,R25,Name
+C47,Name,T_PropNoun Name,R26,Name
+C48,X1,P Ket,R02,X1
+C49,T_Adj,Adj,TERM,T_Adj
+C50,T_Adv_Wkt,Adv_Wkt,TERM,T_Adv_Wkt
+C51,T_Det_Art,Det_Art,TERM,T_Det_Art
+C52,T_Det_Dem,Det_Dem,TERM,T_Det_Dem
+C53,T_Noun,Noun,TERM,T_Noun
+C54,T_Noun_Wkt,Noun_Wkt,TERM,T_Noun_Wkt
+C55,T_Prep_Asal,Prep_Asal,TERM,T_Prep_Asal
+C56,T_Prep_Lok,Prep_Lok,TERM,T_Prep_Lok
+C57,T_Pronoun,Pronoun,TERM,T_Pronoun
+C58,T_PropNoun,PropNoun,TERM,T_PropNoun

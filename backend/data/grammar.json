@@ -1,0 +1,215 @@
+{
+  "start": "K",
+  "terminals": [
+    "Adj",
+    "Adv_Wkt",
+    "Det_Art",
+    "Det_Dem",
+    "Noun",
+    "Noun_Wkt",
+    "Prep_Asal",
+    "Prep_Lok",
+    "Pronoun",
+    "PropNoun"
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "lhs": "K",
+      "rhs": [
+        "S",
+        "P"
+      ]
+    },
+    {
+      "id": "R02",
+      "lhs": "K",
+      "rhs": [
+        "S",
+        "P",
+        "Ket"
+      ]
+    },
+    {
+      "id": "R03",
+      "lhs": "S",
+      "rhs": [
+        "NP"
+      ]
+    },
+    {
+      "id": "R04",
+      "lhs": "S",
+      "rhs": [
+        "Pronoun"
+      ]
+    },
+    {
+      "id": "R05",
+      "lhs": "S",
+      "rhs": [
+        "Det_Dem"
+      ]
+    },
+    {
+      "id": "R06",
+      "lhs": "P",
+      "rhs": [
+        "NP"
+      ]
+    },
+    {
+      "id": "R07",
+      "lhs": "Ket",
+      "rhs": [
+        "PP"
+      ]
+    },
+    {
+      "id": "R08",
+      "lhs": "Ket",
+      "rhs": [
+        "Adv_Wkt"
+      ]
+    },
+    {
+      "id": "R09",
+      "lhs": "Ket",
+      "rhs": [
+        "TimeNP"
+      ]
+    },
+    {
+      "id": "R10",
+      "lhs": "PP",
+      "rhs": [
+        "Prep_Lok",
+        "NP"
+      ]
+    },
+    {
+      "id": "R11",
+      "lhs": "PP",
+      "rhs": [
+        "Prep_Asal",
+        "NP"
+      ]
+    },
+    {
+      "id": "R12",
+      "lhs": "PP",
+      "rhs": [
+        "Prep_Lok",
+        "TimeNP"
+      ]
+    },
+    {
+      "id": "R13",
+      "lhs": "PP",
+      "rhs": [
+        "Prep_Asal",
+        "Adv_Wkt"
+      ]
+    },
+    {
+      "id": "R14",
+      "lhs": "TimeNP",
+      "rhs": [
+        "Noun_Wkt",
+        "Det_Dem"
+      ]
+    },
+    {
+      "id": "R15",
+      "lhs": "NP",
+      "rhs": [
+        "Nom"
+      ]
+    },
+    {
+      "id": "R16",
+      "lhs": "NP",
+      "rhs": [
+        "Det_Art",
+        "Nom"
+      ]
+    },
+    {
+      "id": "R17",
+      "lhs": "NP",
+      "rhs": [
+        "Nom",
+        "Det_Dem"
+      ]
+    },
+    {
+      "id": "R18",
+      "lhs": "NP",
+      "rhs": [
+        "Nom",
+        "Pronoun"
+      ]
+    },
+    {
+      "id": "R19",
+      "lhs": "Nom",
+      "rhs": [
+        "Noun"
+      ]
+    },
+    {
+      "id": "R20",
+      "lhs": "Nom",
+      "rhs": [
+        "Name"
+      ]
+    },
+    {
+      "id": "R21",
+      "lhs": "Nom",
+      "rhs": [
+        "Noun",
+        "Nom"
+      ]
+    },
+    {
+      "id": "R22",
+      "lhs": "Nom",
+      "rhs": [
+        "Nom",
+        "Adj"
+      ]
+    },
+    {
+      "id": "R23",
+      "lhs": "Nom",
+      "rhs": [
+        "Noun",
+        "ArtName"
+      ]
+    },
+    {
+      "id": "R24",
+      "lhs": "ArtName",
+      "rhs": [
+        "Det_Art",
+        "Name"
+      ]
+    },
+    {
+      "id": "R25",
+      "lhs": "Name",
+      "rhs": [
+        "PropNoun"
+      ]
+    },
+    {
+      "id": "R26",
+      "lhs": "Name",
+      "rhs": [
+        "PropNoun",
+        "Name"
+      ]
+    }
+  ]
+}

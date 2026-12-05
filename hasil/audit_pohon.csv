@@ -1,0 +1,11 @@
+﻿id,pola_acuan,pola_cyk,span,daun,predikat,sesuai
+P-01,S–P–Ket,S–P–Ket,"S 1-2, P 3-3, Ket 4-5",mbok titiang bidan ring puskesmas,NP,1
+P-16,S–P,S–P,"S 1-2, P 3-4",i bapa pegawe kantor,NP,1
+P-21,S–P–Ket,S–P–Ket,"S 1-2, P 3-4, Ket 5-6",i meme pegawe kantor ring denpasar,NP,1
+P-31,S–P,S–P,"S 1-2, P 3-4",mahasiswa punika asisten dosen,NP,1
+P-35,S–P,S–P,"S 1-2, P 3-3",bapak titiang dokter,NP,1
+P-46,S–P,S–P,"S 1-1, P 2-3",puniki buku satua,NP,1
+P-52,S–P–Ket,S–P–Ket,"S 1-1, P 2-4, Ket 5-5",titiang murid sekolah dasar dumun,NP,1
+P-55,S–P–Ket,S–P–Ket,"S 1-2, P 3-4, Ket 5-7",guru puniki wali kelas ring warsa puniki,NP,1
+P-61,S–P–Ket,S–P–Ket,"S 1-2, P 3-3, Ket 4-5",bapa titiang guru ring singaraja,NP,1
+P-75,S–P–Ket,S–P–Ket,"S 1-2, P 3-5, Ket 6-7",pamangku punika pamangku pura besakih ring karangasem,NP,1

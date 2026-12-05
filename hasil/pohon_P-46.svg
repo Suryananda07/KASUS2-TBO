@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="448" viewBox="0 0 580 448">
+<rect width="580" height="448" fill="white"/>
+<g stroke="#222" stroke-width="2" fill="white">
+<line x1="100.0" y1="130" x2="100" y2="164"/>
+<line x1="480.0" y1="358" x2="480" y2="392"/>
+<line x1="385.0" y1="282" x2="290" y2="316"/>
+<line x1="385.0" y1="282" x2="480.0" y2="316"/>
+<line x1="385.0" y1="206" x2="385.0" y2="240"/>
+<line x1="385.0" y1="130" x2="385.0" y2="164"/>
+<line x1="242.5" y1="54" x2="100.0" y2="88"/>
+<line x1="242.5" y1="54" x2="385.0" y2="88"/>
+<rect x="15" y="164" width="170" height="42" rx="4"/>
+<rect x="15.0" y="88" width="170" height="42" rx="4"/>
+<rect x="205" y="316" width="170" height="42" rx="4"/>
+<rect x="395" y="392" width="170" height="42" rx="4"/>
+<rect x="395.0" y="316" width="170" height="42" rx="4"/>
+<rect x="300.0" y="240" width="170" height="42" rx="4"/>
+<rect x="300.0" y="164" width="170" height="42" rx="4"/>
+<rect x="300.0" y="88" width="170" height="42" rx="4"/>
+<rect x="157.5" y="12" width="170" height="42" rx="4"/>
+</g><g text-anchor="middle" fill="#111" font-family="Times New Roman" font-size="16">
+<text x="100" y="190">Det_Dem puniki</text>
+<text x="100.0" y="114">S</text>
+<text x="290" y="342">Noun buku</text>
+<text x="480" y="418">Noun satua</text>
+<text x="480.0" y="342">Nom</text>
+<text x="385.0" y="266">Nom</text>
+<text x="385.0" y="190">NP</text>
+<text x="385.0" y="114">P</text>
+<text x="242.5" y="38">K</text>
+</g></svg>
