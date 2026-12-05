@@ -77,9 +77,8 @@ class TestValidator(unittest.TestCase):
         self.assertEqual(unknown, ("blargh",))
         self.assertEqual(tokenize("Dumun,  Bapak titiang guru."), ["dumun", "bapak", "titiang", "guru"])
 
-    def test_all_150_frozen_predictions(self):
+    def check_frozen_predictions(self, gold_cases, expected_scores, expected_audit_size):
         scores, sequences = Counter(), []
-        gold_cases = read_csv(DATA_DIR / "dataset.csv")
         for row in gold_cases:
             with self.subTest(row=row["id"]):
                 words, result = self.parse(row["kalimat_bali"])
@@ -91,10 +90,48 @@ class TestValidator(unittest.TestCase):
                 gold = int(row["gold_valid"])
                 scores[gold, result.accepted] += 1
                 sequences.append(result.tokens)
-        self.assertEqual(scores, {(1, True): 75, (0, False): 64, (0, True): 11})
+        self.assertEqual(scores, expected_scores)
         audit = compare_cfg_cnf(self.cfg, self.cnf, sequences)
-        self.assertEqual(audit["jumlah_uji"], 11171)
+        self.assertEqual(audit["jumlah_uji"], expected_audit_size)
         self.assertEqual(audit["jumlah_perbedaan"], 0)
+
+    def test_all_150_frozen_predictions(self):
+        rows = read_csv(DATA_DIR / "dataset_lengkap.csv")
+        self.check_frozen_predictions(rows, {(1, True): 75, (0, False): 64, (0, True): 11}, 11171)
+
+    def test_final_50_dataset_and_frozen_predictions(self):
+        rows = read_csv(DATA_DIR / "dataset.csv")
+        archive = {row["id"]: row for row in read_csv(DATA_DIR / "dataset_lengkap.csv")}
+        ids = {row["id"] for row in rows}
+        sentences = {tuple(tokenize(row["kalimat_bali"])) for row in rows}
+        self.assertEqual((len(rows), len(ids), len(sentences)), (50, 50, 50))
+        self.assertEqual(rows, [archive[row["id"]] for row in rows])
+        categories = {
+            "Dasar": "minimum", "Pola dasar": "minimum",
+            "Perluasan": "perluasan", "Pola perluasan": "perluasan",
+            "Variasi": "variasi", "Variasi struktur/leksikal": "variasi",
+        }
+        members = {row["anggota"] for row in archive.values()}
+        self.assertEqual({row["anggota"] for row in rows}, members)
+        for member in members:
+            selected = [row for row in rows if row["anggota"] == member]
+            hard_case = "N4" if member in {"JIN", "WP"} else "N3"
+            with self.subTest(member=member):
+                self.assertEqual(Counter(row["gold_valid"] for row in selected), {"1": 5, "0": 5})
+                self.assertEqual(
+                    Counter(categories.get(row["kategori_uji"], row["kategori_uji"]) for row in selected),
+                    {"minimum": 2, "perluasan": 2, "variasi": 1, "N1": 2, "N2": 2, hard_case: 1},
+                )
+        self.assertEqual(
+            Counter(row["gold_pola"] for row in rows if row["gold_valid"] == "1"),
+            {"S–P": 12, "S–P–Ket": 13},
+        )
+        self.assertEqual(Counter(map(len, sentences)), {2: 6, 3: 11, 4: 15, 5: 6, 6: 6, 7: 5, 8: 1})
+        self.assertTrue({
+            "P-01", "P-15", "P-16", "P-21", "P-31", "P-35", "P-46", "P-52",
+            "P-55", "P-61", "P-75", "N-03", "N-12", "N-17", "N-44",
+        } <= ids)
+        self.check_frozen_predictions(rows, {(1, True): 25, (0, False): 19, (0, True): 6}, 11130)
 
 
 if __name__ == "__main__":

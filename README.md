@@ -36,7 +36,7 @@ Respons memuat `sentence`, `tokens`, dan `word_categories` dalam urutan yang sam
 
 - `frontend/src/components/` memuat form dan hasil validasi React. `services/parser.js` menangani komunikasi API dan `styles/` memuat CSS responsif.
 - `backend/app/` memuat API, CLI, serta modul CFG, CNF, CYK, pola, pohon, dan evaluasi.
-- `backend/data/` memuat grammar, CNF acuan, leksikon, dan dataset CSV kelompok.
+- `backend/data/` memuat grammar, CNF acuan, leksikon, dan dua dataset. `dataset.csv` adalah set evaluasi aktif dengan 50 kalimat unik. `dataset_lengkap.csv` menyimpan 150 kalimat sumber untuk arsip dan tes regresi.
 - `backend/tests/` memuat tes parser dan kontrak hasil API.
 - `hasil/` menyimpan bukti pengumpulan. `prediksi.csv`, `ringkasan.json`, dan `waktu_cyk.csv` memuat hasil evaluasi. Dua tabel CYK, pohon SVG, audit pohon, hasil CNF, jejak konversi, dan diagram alur melengkapi dokumentasi.
 
@@ -51,5 +51,9 @@ python -m unittest discover -s backend/tests -v
 ```
 
 Evaluasi ulang ditulis ke `hasil/ulang/`, yang diabaikan Git agar arsip pengumpulan tetap tersimpan. Untuk mengevaluasi dataset lain, tambahkan `--dataset data_lain.csv` dengan skema kolom yang sama. Evaluasi dataset kelompok bersifat *in-sample* karena contoh yang sama digunakan saat menyusun grammar.
+
+Set aktif berisi 25 kalimat positif (10 minimum, 10 perluasan, 5 variasi) dan 25 negatif (10 N1, 10 N2, 3 N3, 2 N4). Setiap anggota menyumbang lima positif dan lima negatif. Setelah contoh demonstrasi dan audit ditetapkan, sisa kuota diisi menurut urutan ID dengan mencocokkan distribusi pola dan panjang token dalam laporan final. P-15 menjadi contoh delapan token dan melengkapi pembagian 12 S–P serta 13 S–P–Ket. Kolom `sumber_status_validasi` memuat informasi yang disebut `sumber/status_validasi` pada deskripsi tugas.
+
+Durasi dalam `hasil/waktu_cyk.csv` berasal dari perangkat yang tercatat pada `hasil/ringkasan.json` dan dapat berbeda dari pengukuran di laporan.
 
 Leksikon memberi label kelas kata setelah tokenisasi. CFG dikonversi ke CNF saat server mulai. CYK menerima kalimat jika simbol awal K muncul pada sel rentang penuh. Backpointer dipetakan kembali ke aturan CFG untuk membentuk pohon dan membaca rentang fungsi. Saat ada beberapa parse, parser memilih subjek terpendek, lalu memakai ID produksi untuk memutus seri.
